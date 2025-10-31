@@ -1,0 +1,51 @@
+<mvc:View
+    controllerName="app01.controller.dashboard"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:tnt="sap.tnt"
+>
+    <Page
+        id="page2"
+        title="{i18n>title}"
+    >
+        <tnt:ToolHeader id="_IDGenToolHeader1">
+            <Button
+                id="_IDGenButton4"
+                icon="sap-icon://menu2"
+                type="Transparent"
+            />
+            <ToolbarSpacer id="_IDGenToolbarSpacer3" />
+            <Text
+                id="_IDGenText3"
+                text="Login page"
+            />
+            <ToolbarSpacer id="_IDGenToolbarSpacer2" />
+            <Button
+                id="_IDGenButton3"
+                text="Hi,{oUserModel>/username}"
+                type="Transparent"
+            />
+        </tnt:ToolHeader>
+        <List id="_IDGenList1" items="{/Products}">
+            <StandardListItem id="_IDGenStandardListItem" type="Active" title="ProductName"></StandardListItem>
+        </List>
+        <footer>
+            <Bar id="_IDGenBar1">
+                <contentLeft>
+                    <Text
+                        id="footer"
+                        text="Copyright@Bhumi"
+                    />
+                </contentLeft>
+                <contentRight>
+                    <Button
+                        id="LogoutButton"
+                        text="Logout"
+                        type="Emphasized"
+                        press="logoutButton()"
+                    />
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

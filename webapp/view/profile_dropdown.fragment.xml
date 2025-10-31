@@ -1,0 +1,10 @@
+<core:FragmentDefination
+xlmns="sap.m"
+xlmns:core="sap.ui.core"
+>
+<Menu>
+    <MenuItem text="My profile" icons="sap-icon://customer"/>
+    <MenuItem text="My profile" icons="sap-icon://action-settings"/>
+    <MenuItem text="My profile" icons="sap-icon://customer"/>
+</Menu>
+</core:FragmentDefination>
